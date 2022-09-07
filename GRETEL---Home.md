@@ -1,5 +1,3 @@
-# GRETEL Wiki
-
 Welcome to the GRETEL wiki! On these pages you will find useful information about the Graph Counterfactual Explanation Evaluation Framework GRETEL, including its aim, and how to use it.
 
 ## Table of Contents
